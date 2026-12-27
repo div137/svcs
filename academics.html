@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Academics at Swami Vivekanand Convent School – Classes LKG to 8, subjects, curriculum overview and educational approach." />
+  <title>Academics | Swami Vivekanand Convent School, Prayagraj</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Nunito+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <style>
+    .class-group-title {
+      font-family: var(--font-head);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--clr-blue);
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      margin-bottom: 1rem;
+      padding-bottom: .5rem;
+      border-bottom: 2px solid var(--clr-border);
+    }
+    .class-group-section { margin-bottom: 2.5rem; }
+    .subjects-wrap { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
+    .approach-card {
+      background: var(--clr-white);
+      border-radius: var(--r-lg);
+      padding: 2rem;
+      border: 1px solid var(--clr-border);
+      display: flex; gap: 1.25rem; align-items: flex-start;
+      transition: box-shadow var(--tr-base), transform var(--tr-base);
+    }
+    .approach-card:hover { box-shadow: var(--shadow-md); transform: translateY(-3px); }
+    .approach-num {
+      width: 44px; height: 44px; min-width: 44px;
+      border-radius: var(--r-md);
+      background: linear-gradient(135deg, var(--clr-navy), var(--clr-blue));
+      color: #fff; font-family: var(--font-head);
+      font-weight: 800; font-size: 1.1rem;
+      display: flex; align-items: center; justify-content: center;
+    }
+  </style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-left">
+      <span class="topbar-scroll-text"><i class="fas fa-star"></i>&nbsp; Swami Vivekanand Convent School – English Medium | LKG to Class 8 | 8:00 AM – 2:00 PM</span>
+    </div>
+    <div class="topbar-right topbar-contact">
+      <a href="tel:9794503121"><i class="fas fa-phone"></i> +91 97945 03121</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon"><i class="fas fa-graduation-cap"></i></div>
+      <div class="nav-logo-text"><span>Swami Vivekanand</span><span>Convent School</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="academics.html" class="active">Academics</a></li>
+      <li><a href="facilities.html">Facilities</a></li>
+      <li><a href="faculty.html">Our Teachers</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="admission.html">Admission</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="admission.html" class="btn btn-orange btn-sm nav-cta">Enquiry Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-backdrop"></div>
+  <div class="mobile-nav-panel">
+    <div class="mobile-nav-close"><button id="mobileNavClose"><i class="fas fa-times"></i></button></div>
+    <ul class="mobile-nav-links">
+      <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="about.html"><i class="fas fa-school"></i> About</a></li>
+      <li><a href="academics.html" class="active"><i class="fas fa-book-open"></i> Academics</a></li>
+      <li><a href="facilities.html"><i class="fas fa-building"></i> Facilities</a></li>
+      <li><a href="faculty.html"><i class="fas fa-chalkboard-teacher"></i> Our Teachers</a></li>
+      <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+      <li><a href="admission.html"><i class="fas fa-file-alt"></i> Admission</a></li>
+      <li><a href="contact.html"><i class="fas fa-phone"></i> Contact</a></li>
+    </ul>
+    <a href="admission.html" class="btn btn-orange btn-block">Enquiry Now <i class="fas fa-arrow-right"></i></a>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container page-hero-content">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span>Academics</span>
+    </div>
+    <h1>Our Academic Programme</h1>
+    <p>A structured and nurturing educational journey from early childhood through upper primary — building strong foundations at every stage.</p>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="section-pad" style="background:var(--clr-white);">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;" class="vm-grid">
+      <div data-reveal="left">
+        <span class="kicker" style="display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--clr-blue);background:rgba(36,87,167,.09);border-radius:9999px;padding:5px 14px;margin-bottom:1rem;"><i class="fas fa-book-open"></i> Our Curriculum</span>
+        <h2 style="font-family:var(--font-head);font-size:clamp(1.6rem,3vw,2.2rem);color:var(--clr-navy);margin-bottom:1rem;">Building Strong <span style="color:var(--clr-blue);">Academic Foundations</span></h2>
+        <p style="color:var(--clr-text-muted);line-height:1.8;margin-bottom:1rem;">At Swami Vivekanand Convent School, we follow a structured academic programme designed to meet the developmental needs of children at each stage — from early childhood through upper primary education.</p>
+        <p style="color:var(--clr-text-muted);line-height:1.8;margin-bottom:1.5rem;">Our teaching approach focuses on concept clarity, active participation, and building confidence alongside academic knowledge. The subject allocation and specific curriculum details may vary by class and are guided by standard school educational norms.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+          <div style="background:rgba(36,87,167,.06);border-radius:12px;padding:1.25rem;text-align:center;">
+            <div style="font-size:1.8rem;font-weight:800;color:var(--clr-blue);font-family:var(--font-head);">10</div>
+            <div style="font-size:.8rem;color:var(--clr-text-muted);font-weight:600;">Classes Offered</div>
+          </div>
+          <div style="background:rgba(245,158,11,.08);border-radius:12px;padding:1.25rem;text-align:center;">
+            <div style="font-size:1.8rem;font-weight:800;color:var(--clr-orange-dark);font-family:var(--font-head);">7+</div>
+            <div style="font-size:.8rem;color:var(--clr-text-muted);font-weight:600;">Core Subjects</div>
+          </div>
+        </div>
+      </div>
+      <div data-reveal="right">
+        <img src="School/9.jpeg" alt="Students in Classroom" loading="lazy" style="width:100%;height:380px;object-fit:cover;border-radius:20px;box-shadow:var(--shadow-xl);" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLASSES -->
+<section class="section-pad" style="background:var(--clr-bg);">
+  <div class="container">
+    <div class="sec-header" data-reveal="up">
+      <span class="kicker"><i class="fas fa-chalkboard"></i> Class Structure</span>
+      <h2>Classes We <span>Offer</span></h2>
+      <p>Our school offers a complete educational journey from early childhood education to upper primary level.</p>
+    </div>
+
+    <!-- Early Education -->
+    <div class="class-group-section" data-reveal="up">
+      <div class="class-group-title"><i class="fas fa-seedling"></i>&nbsp; Early Education</div>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;">
+        <div class="card-base" style="display:flex;gap:1.25rem;align-items:center;">
+          <div style="font-size:2.2rem;">🌱</div>
+          <div>
+            <h3 style="font-size:1.1rem;color:var(--clr-navy);margin-bottom:.25rem;">LKG — Lower Kindergarten</h3>
+            <p style="font-size:.85rem;color:var(--clr-text-muted);">Introduction to the school environment, language awareness, numbers, colours, shapes, and play-based learning.</p>
+          </div>
+        </div>
+        <div class="card-base" style="display:flex;gap:1.25rem;align-items:center;">
+          <div style="font-size:2.2rem;">🌿</div>
+          <div>
+            <h3 style="font-size:1.1rem;color:var(--clr-navy);margin-bottom:.25rem;">UKG — Upper Kindergarten</h3>
+            <p style="font-size:.85rem;color:var(--clr-text-muted);">Building on early learning — reading readiness, writing practice, basic arithmetic, and social skills development.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Primary -->
+    <div class="class-group-section" data-reveal="up">
+      <div class="class-group-title"><i class="fas fa-book"></i>&nbsp; Primary Education — Class 1 to 5</div>
+      <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;" class="cls-grid-5">
+        <div class="class-card primary"><div class="class-card-emoji">📗</div><div class="class-card-level">Class 1</div><div class="class-card-group">Primary</div></div>
+        <div class="class-card primary"><div class="class-card-emoji">📘</div><div class="class-card-level">Class 2</div><div class="class-card-group">Primary</div></div>
+        <div class="class-card primary"><div class="class-card-emoji">📙</div><div class="class-card-level">Class 3</div><div class="class-card-group">Primary</div></div>
+        <div class="class-card primary"><div class="class-card-emoji">📕</div><div class="class-card-level">Class 4</div><div class="class-card-group">Primary</div></div>
+        <div class="class-card primary"><div class="class-card-emoji">📔</div><div class="class-card-level">Class 5</div><div class="class-card-group">Primary</div></div>
+      </div>
+    </div>
+
+    <!-- Upper Primary -->
+    <div class="class-group-section" data-reveal="up">
+      <div class="class-group-title"><i class="fas fa-flask"></i>&nbsp; Upper Primary Education — Class 6 to 8</div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;" class="cls-grid-3">
+        <div class="class-card upper"><div class="class-card-emoji">🔬</div><div class="class-card-level">Class 6</div><div class="class-card-group">Upper Primary</div></div>
+        <div class="class-card upper"><div class="class-card-emoji">🔭</div><div class="class-card-level">Class 7</div><div class="class-card-group">Upper Primary</div></div>
+        <div class="class-card upper"><div class="class-card-emoji">🏆</div><div class="class-card-level">Class 8</div><div class="class-card-group">Upper Primary</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUBJECTS -->
+<section class="section-pad" style="background:var(--clr-white);">
+  <div class="container">
+    <div class="sec-header" data-reveal="up">
+      <span class="kicker"><i class="fas fa-book-open"></i> Subjects</span>
+      <h2>Core <span>Subjects</span></h2>
+      <p>The following subjects are taught as part of the general school curriculum. Exact subject allocation varies by class level.</p>
+    </div>
+    <div class="subjects-wrap" style="justify-content:center;" data-reveal="up">
+      <span class="subject-pill"><span class="emoji">📖</span> English</span>
+      <span class="subject-pill"><span class="emoji">📝</span> Hindi</span>
+      <span class="subject-pill"><span class="emoji">🔢</span> Mathematics</span>
+      <span class="subject-pill"><span class="emoji">🌍</span> Environmental Studies</span>
+      <span class="subject-pill"><span class="emoji">⚗️</span> Science</span>
+      <span class="subject-pill"><span class="emoji">🗺️</span> Social Studies</span>
+      <span class="subject-pill"><span class="emoji">💻</span> Computer Education</span>
+    </div>
+    <p style="text-align:center;margin-top:1.5rem;font-size:.82rem;color:var(--clr-text-muted);max-width:560px;margin-inline:auto;" data-reveal="up">
+      <i class="fas fa-info-circle" style="color:var(--clr-orange);"></i>
+      Subject allocation may vary by class. For exact details please contact the school.
+    </p>
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section class="section-pad" style="background:var(--clr-bg);">
+  <div class="container">
+    <div class="sec-header" data-reveal="up">
+      <span class="kicker"><i class="fas fa-lightbulb"></i> How We Teach</span>
+      <h2>Our Educational <span>Approach</span></h2>
+      <p>We believe in an approach that combines academic rigour with student-centred, engaging teaching methods.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;" class="vm-grid">
+      <div class="approach-card" data-reveal="left" data-delay="100">
+        <div class="approach-num">01</div>
+        <div>
+          <h3 style="font-size:1.05rem;color:var(--clr-navy);margin-bottom:.5rem;">Concept-Based Learning</h3>
+          <p style="color:var(--clr-text-muted);font-size:.9rem;line-height:1.7;">Rather than rote memorisation, our teachers focus on helping students understand the 'why' behind every topic — building lasting knowledge.</p>
+        </div>
+      </div>
+      <div class="approach-card" data-reveal="right" data-delay="150">
+        <div class="approach-num">02</div>
+        <div>
+          <h3 style="font-size:1.05rem;color:var(--clr-navy);margin-bottom:.5rem;">Active Classroom Participation</h3>
+          <p style="color:var(--clr-text-muted);font-size:.9rem;line-height:1.7;">Students are encouraged to ask questions, participate in discussions and engage actively — making the classroom a lively space for learning.</p>
+        </div>
+      </div>
+      <div class="approach-card" data-reveal="left" data-delay="200">
+        <div class="approach-num">03</div>
+        <div>
+          <h3 style="font-size:1.05rem;color:var(--clr-navy);margin-bottom:.5rem;">Regular Assessment & Feedback</h3>
+          <p style="color:var(--clr-text-muted);font-size:.9rem;line-height:1.7;">Periodic tests and assignments help teachers track progress and provide timely feedback so every student stays on the right path.</p>
+        </div>
+      </div>
+      <div class="approach-card" data-reveal="right" data-delay="250">
+        <div class="approach-num">04</div>
+        <div>
+          <h3 style="font-size:1.05rem;color:var(--clr-navy);margin-bottom:.5rem;">Individual Attention</h3>
+          <p style="color:var(--clr-text-muted);font-size:.9rem;line-height:1.7;">Our teachers take time to understand each student's strengths and challenges, offering support and encouragement to help every child progress.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLASSROOM PHOTOS -->
+<section class="section-pad" style="background:var(--clr-white);">
+  <div class="container">
+    <div class="sec-header" data-reveal="up">
+      <span class="kicker"><i class="fas fa-camera"></i> Inside Our Classrooms</span>
+      <h2>Learning in <span>Action</span></h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;" data-reveal="up">
+      <img src="School/1.jpeg"  alt="Students Studying"      loading="lazy" style="width:100%;height:220px;object-fit:cover;border-radius:14px;" />
+      <img src="School/4.jpeg"  alt="Writing Examination"    loading="lazy" style="width:100%;height:220px;object-fit:cover;border-radius:14px;" />
+      <img src="School/11.jpeg" alt="Girls in Classroom"     loading="lazy" style="width:100%;height:220px;object-fit:cover;border-radius:14px;" />
+      <img src="School/5.jpeg"  alt="Learning Session"       loading="lazy" style="width:100%;height:220px;object-fit:cover;border-radius:14px;" />
+      <img src="School/6.jpeg"  alt="Classroom Study"        loading="lazy" style="width:100%;height:220px;object-fit:cover;border-radius:14px;" />
+      <img src="School/9.jpeg"  alt="Girls Studying"         loading="lazy" style="width:100%;height:220px;object-fit:cover;border-radius:14px;" />
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container cta-inner" data-reveal="up">
+    <span class="kicker"><i class="fas fa-graduation-cap"></i> Admission Open</span>
+    <h2>Enrol Your Child Today</h2>
+    <p>Admissions open for LKG to Class 8. Connect with us for more information about the admission process.</p>
+    <div class="cta-actions">
+      <a href="admission.html" class="btn btn-orange btn-lg">Admission Enquiry <i class="fas fa-file-alt"></i></a>
+      <a href="contact.html"   class="btn btn-outline btn-lg">Contact School <i class="fas fa-phone"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo"><i class="fas fa-graduation-cap"></i><span>Swami Vivekanand Convent School</span></div>
+        <p>English Medium School | Jari Bazar, Prayagraj | LKG to Class 8</p>
+        <div class="footer-socials">
+          <a href="mailto:kesharwaniajay697@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="tel:9794503121" aria-label="Call"><i class="fas fa-phone"></i></a>
+          <a href="https://wa.me/919794503121" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><ul class="footer-links">
+        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About</a></li>
+        <li><a href="academics.html"><i class="fas fa-chevron-right"></i> Academics</a></li>
+        <li><a href="facilities.html"><i class="fas fa-chevron-right"></i> Facilities</a></li>
+        <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>School Info</h4><ul class="footer-info">
+        <li><i class="fas fa-map-marker-alt"></i> Jari Bazar, Prayagraj, U.P.</li>
+        <li><i class="fas fa-language"></i> English Medium</li>
+        <li><i class="fas fa-chalkboard"></i> LKG to Class 8</li>
+        <li><i class="fas fa-clock"></i> 8:00 AM – 2:00 PM</li>
+        <li><i class="fas fa-bus-alt"></i> Bus: Not Available</li>
+      </ul></div>
+      <div class="footer-col"><h4>Contact</h4><div class="footer-contact-links">
+        <a href="mailto:kesharwaniajay697@gmail.com"><i class="fas fa-envelope"></i> kesharwaniajay697@gmail.com</a>
+        <a href="tel:9794503121"><i class="fas fa-phone"></i> Ajay Sir: +91 97945 03121</a>
+        <a href="admission.html" class="btn btn-orange btn-sm" style="margin-top:.5rem;">Admission Enquiry</a>
+      </div></div>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="container footer-bottom-inner">
+    <p>&copy; 2026 Swami Vivekanand Convent School. All Rights Reserved.</p>
+    <div><a href="faq.html">FAQ</a> &nbsp;|&nbsp; <a href="sitemap.xml">Sitemap</a></div>
+  </div></div>
+  <div class="dev-strip"><div class="container dev-strip-inner">
+    <p>Designed &amp; Developed by <strong>BIBHU EDUTECH</strong></p>
+    <div class="dev-btns">
+      <a href="https://wa.me/916307345294" target="_blank" rel="noopener" class="dev-btn dev-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      <a href="mailto:bibhuedutech@gmail.com" class="dev-btn dev-btn-mail"><i class="fas fa-envelope"></i> Contact Developer</a>
+    </div>
+  </div></div>
+</footer>
+
+<nav class="mobile-bottom-nav"><ul>
+  <li><a href="index.html"><i class="fas fa-home"></i><span>Home</span></a></li>
+  <li><a href="about.html"><i class="fas fa-school"></i><span>About</span></a></li>
+  <li><a href="academics.html" class="active"><i class="fas fa-book"></i><span>Academics</span></a></li>
+  <li><a href="gallery.html"><i class="fas fa-images"></i><span>Gallery</span></a></li>
+  <li><a href="contact.html"><i class="fas fa-phone"></i><span>Contact</span></a></li>
+</ul></nav>
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+<style>
+.vm-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;}
+.cls-grid-5{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;}
+.cls-grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
+@media(max-width:768px){.vm-grid,.cls-grid-5,.cls-grid-3{grid-template-columns:1fr 1fr;}}
+@media(max-width:480px){.cls-grid-5,.cls-grid-3{grid-template-columns:1fr 1fr;}}
+</style>
+<script src="js/config.js"></script><script src="js/main.js"></script>
+</body>
+</html>

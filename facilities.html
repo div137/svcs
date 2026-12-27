@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="School Facilities at Swami Vivekanand Convent School, Prayagraj – classrooms, computer education, learning resources and campus environment." />
+  <title>Facilities | Swami Vivekanand Convent School, Prayagraj</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Nunito+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <style>
+    .facility-card {
+      background: var(--clr-white);
+      border-radius: var(--r-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--clr-border);
+      transition: transform var(--tr-base), box-shadow var(--tr-base);
+    }
+    .facility-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+    .facility-card-img { height: 200px; overflow: hidden; background: var(--clr-surface); }
+    .facility-card-img img { width:100%; height:100%; object-fit:cover; transition: transform var(--tr-slow); }
+    .facility-card:hover .facility-card-img img { transform: scale(1.06); }
+    .facility-card-body { padding: 1.5rem; }
+    .facility-card-icon {
+      width: 48px; height: 48px;
+      border-radius: var(--r-md);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+    }
+    .facility-card-body h3 { font-size: 1.05rem; color: var(--clr-navy); margin-bottom: .5rem; }
+    .facility-card-body p  { font-size: .88rem; color: var(--clr-text-muted); line-height: 1.65; }
+    .facility-tag {
+      display: inline-block;
+      font-size: .7rem; font-weight: 700;
+      letter-spacing: .5px; text-transform: uppercase;
+      padding: 3px 10px; border-radius: 9999px;
+      margin-bottom: .75rem;
+    }
+    .fac-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    @media(max-width:900px){ .fac-grid { grid-template-columns: repeat(2,1fr); } }
+    @media(max-width:540px){ .fac-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-left">
+      <span class="topbar-scroll-text"><i class="fas fa-star"></i>&nbsp; Swami Vivekanand Convent School – English Medium | LKG to Class 8 | 8:00 AM – 2:00 PM</span>
+    </div>
+    <div class="topbar-right topbar-contact">
+      <a href="tel:9794503121"><i class="fas fa-phone"></i> +91 97945 03121</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon"><i class="fas fa-graduation-cap"></i></div>
+      <div class="nav-logo-text"><span>Swami Vivekanand</span><span>Convent School</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="academics.html">Academics</a></li>
+      <li><a href="facilities.html" class="active">Facilities</a></li>
+      <li><a href="faculty.html">Our Teachers</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="admission.html">Admission</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="admission.html" class="btn btn-orange btn-sm nav-cta">Enquiry Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-backdrop"></div>
+  <div class="mobile-nav-panel">
+    <div class="mobile-nav-close"><button id="mobileNavClose"><i class="fas fa-times"></i></button></div>
+    <ul class="mobile-nav-links">
+      <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="about.html"><i class="fas fa-school"></i> About</a></li>
+      <li><a href="academics.html"><i class="fas fa-book-open"></i> Academics</a></li>
+      <li><a href="facilities.html" class="active"><i class="fas fa-building"></i> Facilities</a></li>
+      <li><a href="faculty.html"><i class="fas fa-chalkboard-teacher"></i> Our Teachers</a></li>
+      <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+      <li><a href="admission.html"><i class="fas fa-file-alt"></i> Admission</a></li>
+      <li><a href="contact.html"><i class="fas fa-phone"></i> Contact</a></li>
+    </ul>
+    <a href="admission.html" class="btn btn-orange btn-block">Enquiry Now <i class="fas fa-arrow-right"></i></a>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span>Facilities</span></div>
+    <h1>School Facilities</h1>
+    <p>An overview of the educational environment, learning resources and campus facilities at Swami Vivekanand Convent School.</p>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="section-pad-sm" style="background:var(--clr-white);">
+  <div class="container" style="max-width:800px;text-align:center;" data-reveal="up">
+    <span class="kicker" style="display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--clr-blue);background:rgba(36,87,167,.09);border-radius:9999px;padding:5px 14px;margin-bottom:1rem;"><i class="fas fa-building"></i> Our Campus</span>
+    <h2 style="font-family:var(--font-head);font-size:clamp(1.6rem,3vw,2.2rem);color:var(--clr-navy);margin-bottom:1rem;">A Focused Learning <span style="color:var(--clr-blue);">Environment</span></h2>
+    <p style="color:var(--clr-text-muted);line-height:1.8;">Our school provides a structured, safe and supportive campus where students can focus on learning and growth. The sections below describe our educational priorities and the facilities currently available at the school.</p>
+    <p style="color:var(--clr-text-muted);font-size:.82rem;margin-top:.75rem;"><i class="fas fa-info-circle" style="color:var(--clr-orange);"></i> Sections marked as <strong>Educational Priority</strong> represent our goals and ongoing improvements rather than fully established infrastructure.</p>
+  </div>
+</section>
+
+<!-- BUS NOTICE -->
+<div style="background:var(--clr-bg);padding:1.5rem 0 0;">
+  <div class="container" style="max-width:700px;" data-reveal="up">
+    <div class="bus-notice">
+      <i class="fas fa-bus-alt"></i>
+      <div>
+        <strong>School Bus Facility: Currently Not Available</strong>
+        <p style="font-size:.88rem;margin-top:2px;">The school does not currently offer a school bus service. Parents and guardians are requested to arrange their own transportation for students.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FACILITIES GRID -->
+<section class="section-pad" style="background:var(--clr-bg);">
+  <div class="container">
+    <div class="sec-header" data-reveal="up">
+      <span class="kicker"><i class="fas fa-th-large"></i> What We Offer</span>
+      <h2>Our <span>Facilities</span></h2>
+    </div>
+    <div class="fac-grid">
+
+      <div class="facility-card" data-reveal="up" data-delay="100">
+        <div class="facility-card-img">
+          <img src="School/1.jpeg" alt="Classrooms" loading="lazy" />
+        </div>
+        <div class="facility-card-body">
+          <span class="facility-tag" style="background:rgba(36,87,167,.1);color:var(--clr-blue);">Available</span>
+          <div class="facility-card-icon" style="background:rgba(36,87,167,.1);"><i class="fas fa-chalkboard" style="color:var(--clr-blue);"></i></div>
+          <h3>Classroom Learning</h3>
+          <p>Dedicated classrooms for each class group — providing a structured and focused learning space for all students from LKG to Class 8.</p>
+        </div>
+      </div>
+
+      <div class="facility-card" data-reveal="up" data-delay="150">
+        <div class="facility-card-img">
+          <img src="School/4.jpeg" alt="Mathematics Education" loading="lazy" />
+        </div>
+        <div class="facility-card-body">
+          <span class="facility-tag" style="background:rgba(36,87,167,.1);color:var(--clr-blue);">Available</span>
+          <div class="facility-card-icon" style="background:rgba(245,158,11,.1);"><i class="fas fa-calculator" style="color:var(--clr-orange);"></i></div>
+          <h3>Mathematics Education</h3>
+          <p>Concept-based mathematics teaching with dedicated instruction from Satya Prakash Sir, helping students build strong numerical foundations.</p>
+        </div>
+      </div>
+
+      <div class="facility-card" data-reveal="up" data-delay="200">
+        <div class="facility-card-img">
+          <img src="School/9.jpeg" alt="Computer Education" loading="lazy" />
+        </div>
+        <div class="facility-card-body">
+          <span class="facility-tag" style="background:rgba(99,102,241,.1);color:#6366F1;">Available</span>
+          <div class="facility-card-icon" style="background:rgba(99,102,241,.1);"><i class="fas fa-laptop" style="color:#6366F1;"></i></div>
+          <h3>Computer Education</h3>
+          <p>Basic computer literacy and digital skills are taught by Karan Sir, preparing students with essential technology skills for the future.</p>
+        </div>
+      </div>
+
+      <div class="facility-card" data-reveal="up" data-delay="100">
+        <div class="facility-card-img">
+          <img src="School/11.jpeg" alt="Student Coordination" loading="lazy" />
+        </div>
+        <div class="facility-card-body">
+          <span class="facility-tag" style="background:rgba(22,134,93,.1);color:var(--clr-green);">Available</span>
+          <div class="facility-card-icon" style="background:rgba(22,134,93,.1);"><i class="fas fa-users" style="color:var(--clr-green);"></i></div>
+          <h3>Student Coordination</h3>
+          <p>Laxmi Mam serves as School Coordinator, supporting student welfare, parent communication and overall school activities.</p>
+        </div>
+      </div>
+
+      <div class="facility-card" data-reveal="up" data-delay="150">
+        <div class="facility-card-img">
+          <img src="School/7.jpeg" alt="Morning Assembly" loading="lazy" />
+        </div>
+        <div class="facility-card-body">
+          <span class="facility-tag" style="background:rgba(36,87,167,.1);color:var(--clr-blue);">Available</span>
+          <div class="facility-card-icon" style="background:rgba(36,87,167,.1);"><i class="fas fa-flag" style="color:var(--clr-blue);"></i></div>
+          <h3>Morning Assembly</h3>
+          <p>Daily morning assembly is held on the school rooftop, promoting discipline, national pride, and a positive start to every school day.</p>
+        </div>
+      </div>
+
+      <div class="facility-card" data-reveal="up" data-delay="200">
+        <div class="facility-card-img">
+          <img src="School/8.jpeg" alt="Safe Campus" loading="lazy" />
+        </div>
+        <div class="facility-card-body">
+          <span class="facility-tag" style="background:rgba(22,134,93,.1);color:var(--clr-green);">Available</span>
+          <div class="facility-card-icon" style="background:rgba(22,134,93,.1);"><i class="fas fa-shield-alt" style="color:var(--clr-green);"></i></div>
+          <h3>Safe Campus Environment</h3>
+          <p>The school maintains a safe and disciplined campus with supervision during school hours to ensure the wellbeing of every student.</p>
+        </div>
+      </div>
+
+      <!-- Educational Priority cards -->
+      <div class="facility-card" data-reveal="up" data-delay="100">
+        <div class="facility-card-img" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;">📚</div>
+        <div class="facility-card-body">
+          <span class="facility-tag" style="background:rgba(245,158,11,.1);color:var(--clr-orange-dark);">Educational Priority</span>
+          <div class="facility-card-icon" style="background:rgba(245,158,11,.1);"><i class="fas fa-book" style="color:var(--clr-orange);"></i></div>
+          <h3>Reading &amp; Learning Resources</h3>
+          <p>Providing appropriate learning materials, textbooks and reference resources to support effective teaching and self-study for all students.</p>
+        </div>
+      </div>
+
+      <div class="facility-card" data-reveal="up" data-delay="150">
+        <div class="facility-card-img" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;">🎨</div>
+        <div class="facility-card-body">
+          <span class="facility-tag" style="background:rgba(236,72,153,.1);color:#EC4899;">Educational Priority</span>
+          <div class="facility-card-icon" style="background:rgba(236,72,153,.1);"><i class="fas fa-paint-brush" style="color:#EC4899;"></i></div>
+          <h3>Creative Activities</h3>
+          <p>Encouraging creative expression through drawing, writing and other activities that develop imagination and fine motor skills alongside academics.</p>
+        </div>
+      </div>
+
+      <div class="facility-card" data-reveal="up" data-delay="200">
+        <div class="facility-card-img" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;">🌱</div>
+        <div class="facility-card-body">
+          <span class="facility-tag" style="background:rgba(245,158,11,.1);color:var(--clr-orange-dark);">Educational Priority</span>
+          <div class="facility-card-icon" style="background:rgba(22,134,93,.1);"><i class="fas fa-seedling" style="color:var(--clr-green);"></i></div>
+          <h3>Overall Student Development</h3>
+          <p>Beyond academics — building confidence, character, responsibility and social skills that prepare students for life beyond the classroom.</p>
+        </div>
+      </div>
+
+    </div><!-- /fac-grid -->
+  </div>
+</section>
+
+<!-- CAMPUS PHOTOS -->
+<section class="section-pad" style="background:var(--clr-white);">
+  <div class="container">
+    <div class="sec-header" data-reveal="up">
+      <span class="kicker"><i class="fas fa-camera"></i> Our Campus</span>
+      <h2>School <span>Campus Photos</span></h2>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;" data-reveal="up">
+      <img src="School/2.jpeg"  alt="School Building"   loading="lazy" style="width:100%;height:280px;object-fit:cover;border-radius:16px;" />
+      <img src="School/3.jpeg"  alt="School Front"      loading="lazy" style="width:100%;height:280px;object-fit:cover;border-radius:16px;" />
+      <img src="School/7.jpeg"  alt="School Assembly"   loading="lazy" style="width:100%;height:220px;object-fit:cover;border-radius:16px;" />
+      <img src="School/8.jpeg"  alt="Students Uniform"  loading="lazy" style="width:100%;height:220px;object-fit:cover;border-radius:16px;" />
+    </div>
+  </div>
+</section>
+
+<!-- TIMINGS INFO -->
+<section class="section-pad-sm" style="background:var(--clr-bg);">
+  <div class="container" style="max-width:720px;" data-reveal="up">
+    <div style="background:var(--clr-white);border-radius:var(--r-xl);padding:2.5rem;border:1px solid var(--clr-border);box-shadow:var(--shadow-sm);">
+      <h3 style="font-size:1.3rem;color:var(--clr-navy);margin-bottom:1.5rem;text-align:center;"><i class="fas fa-clock" style="color:var(--clr-blue);margin-right:.5rem;"></i>School Timings &amp; Important Information</h3>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;" class="info-2col">
+        <div style="background:rgba(36,87,167,.05);border-radius:12px;padding:1.25rem;text-align:center;">
+          <i class="fas fa-clock" style="font-size:1.5rem;color:var(--clr-blue);margin-bottom:.5rem;display:block;"></i>
+          <strong style="display:block;color:var(--clr-navy);margin-bottom:3px;">School Hours</strong>
+          <span style="color:var(--clr-text-muted);font-size:.9rem;">8:00 AM – 2:00 PM</span>
+        </div>
+        <div style="background:rgba(36,87,167,.05);border-radius:12px;padding:1.25rem;text-align:center;">
+          <i class="fas fa-calendar-alt" style="font-size:1.5rem;color:var(--clr-blue);margin-bottom:.5rem;display:block;"></i>
+          <strong style="display:block;color:var(--clr-navy);margin-bottom:3px;">Working Days</strong>
+          <span style="color:var(--clr-text-muted);font-size:.9rem;">Monday to Saturday</span>
+        </div>
+        <div style="background:rgba(22,134,93,.05);border-radius:12px;padding:1.25rem;text-align:center;">
+          <i class="fas fa-language" style="font-size:1.5rem;color:var(--clr-green);margin-bottom:.5rem;display:block;"></i>
+          <strong style="display:block;color:var(--clr-navy);margin-bottom:3px;">Medium of Instruction</strong>
+          <span style="color:var(--clr-text-muted);font-size:.9rem;">English Medium</span>
+        </div>
+        <div style="background:rgba(239,68,68,.05);border-radius:12px;padding:1.25rem;text-align:center;">
+          <i class="fas fa-bus-alt" style="font-size:1.5rem;color:#DC2626;margin-bottom:.5rem;display:block;"></i>
+          <strong style="display:block;color:var(--clr-navy);margin-bottom:3px;">School Bus</strong>
+          <span style="color:#DC2626;font-size:.9rem;font-weight:600;">Not Available</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container cta-inner" data-reveal="up">
+    <span class="kicker"><i class="fas fa-graduation-cap"></i> Admission Open</span>
+    <h2>Enrol Your Child Today</h2>
+    <p>Contact us to learn more about admissions, school timings and the learning environment we offer.</p>
+    <div class="cta-actions">
+      <a href="admission.html" class="btn btn-orange btn-lg">Admission Enquiry <i class="fas fa-file-alt"></i></a>
+      <a href="contact.html"   class="btn btn-outline btn-lg">Contact School <i class="fas fa-phone"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top"><div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo"><i class="fas fa-graduation-cap"></i><span>Swami Vivekanand Convent School</span></div>
+      <p>English Medium School | Jari Bazar, Prayagraj | LKG to Class 8</p>
+      <div class="footer-socials">
+        <a href="mailto:kesharwaniajay697@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="tel:9794503121" aria-label="Call"><i class="fas fa-phone"></i></a>
+        <a href="https://wa.me/919794503121" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Quick Links</h4><ul class="footer-links">
+      <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+      <li><a href="about.html"><i class="fas fa-chevron-right"></i> About</a></li>
+      <li><a href="academics.html"><i class="fas fa-chevron-right"></i> Academics</a></li>
+      <li><a href="facilities.html"><i class="fas fa-chevron-right"></i> Facilities</a></li>
+      <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+      <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>School Info</h4><ul class="footer-info">
+      <li><i class="fas fa-map-marker-alt"></i> Jari Bazar, Prayagraj, U.P.</li>
+      <li><i class="fas fa-language"></i> English Medium</li>
+      <li><i class="fas fa-chalkboard"></i> LKG to Class 8</li>
+      <li><i class="fas fa-clock"></i> 8:00 AM – 2:00 PM</li>
+      <li><i class="fas fa-bus-alt"></i> Bus: Not Available</li>
+    </ul></div>
+    <div class="footer-col"><h4>Contact</h4><div class="footer-contact-links">
+      <a href="mailto:kesharwaniajay697@gmail.com"><i class="fas fa-envelope"></i> kesharwaniajay697@gmail.com</a>
+      <a href="tel:9794503121"><i class="fas fa-phone"></i> Ajay Sir: +91 97945 03121</a>
+      <a href="admission.html" class="btn btn-orange btn-sm" style="margin-top:.5rem;">Admission Enquiry</a>
+    </div></div>
+  </div></div>
+  <div class="footer-bottom"><div class="container footer-bottom-inner">
+    <p>&copy; 2026 Swami Vivekanand Convent School. All Rights Reserved.</p>
+    <div><a href="faq.html">FAQ</a> &nbsp;|&nbsp; <a href="sitemap.xml">Sitemap</a></div>
+  </div></div>
+  <div class="dev-strip"><div class="container dev-strip-inner">
+    <p>Designed &amp; Developed by <strong>BIBHU EDUTECH</strong></p>
+    <div class="dev-btns">
+      <a href="https://wa.me/916307345294" target="_blank" rel="noopener" class="dev-btn dev-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      <a href="mailto:bibhuedutech@gmail.com" class="dev-btn dev-btn-mail"><i class="fas fa-envelope"></i> Contact Developer</a>
+    </div>
+  </div></div>
+</footer>
+
+<nav class="mobile-bottom-nav"><ul>
+  <li><a href="index.html"><i class="fas fa-home"></i><span>Home</span></a></li>
+  <li><a href="about.html"><i class="fas fa-school"></i><span>About</span></a></li>
+  <li><a href="academics.html"><i class="fas fa-book"></i><span>Academics</span></a></li>
+  <li><a href="gallery.html"><i class="fas fa-images"></i><span>Gallery</span></a></li>
+  <li><a href="contact.html"><i class="fas fa-phone"></i><span>Contact</span></a></li>
+</ul></nav>
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+<style>.info-2col{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;}@media(max-width:480px){.info-2col{grid-template-columns:1fr;}}</style>
+<script src="js/config.js"></script><script src="js/main.js"></script>
+</body>
+</html>

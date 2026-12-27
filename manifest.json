@@ -1,0 +1,16 @@
+{
+  "name": "Swami Vivekanand Convent School",
+  "short_name": "SVS School",
+  "description": "Official website of Swami Vivekanand Convent School, Jari Bazar, Prayagraj",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#1a237e",
+  "theme_color": "#e91e8c",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "assets/favicon/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/favicon/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "categories": ["education"],
+  "lang": "en-IN"
+}

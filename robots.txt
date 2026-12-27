@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /environment/
+Disallow: /WebPage/
+
+Sitemap: https://svsprayagraj.edu.in/sitemap.xml
