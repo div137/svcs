@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swami Vivekanand School | Jari Bazar, Prayagraj</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== TOP BAR ===== -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span><i class="fas fa-map-marker-alt"></i> Jari Bazar, Prayagraj, U.P.</span>
+      <span><i class="fas fa-phone"></i> +91 98765 43210</span>
+      <span><i class="fas fa-envelope"></i> info@svsprayagraj.edu.in</span>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <div class="logo">
+        <div class="logo-icon">
+          <i class="fas fa-graduation-cap"></i>
+        </div>
+        <div class="logo-text">
+          <span class="logo-main">Swami Vivekanand</span>
+          <span class="logo-sub">School, Prayagraj</span>
+        </div>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="school.html">School</a></li>
+        <li><a href="faculty.html">Faculty</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="developer.html">Developer</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SLIDER ===== -->
+  <section class="hero" id="home">
+    <div class="slider" id="heroSlider">
+
+      <div class="slide active" style="background-image: url('../School/2.jpeg');">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="badge">Welcome to</span>
+          <h1>Swami Vivekanand<br><span>School</span></h1>
+          <p>Jari Bazar, Prayagraj — Shaping bright futures through knowledge, discipline & values.</p>
+          <div class="hero-btns">
+            <a href="about.html" class="btn btn-primary">Know More <i class="fas fa-arrow-right"></i></a>
+            <a href="school.html" class="btn btn-outline">Our School <i class="fas fa-school"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image: url('../School/3.jpeg');">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="badge">Excellence in</span>
+          <h1>Quality<br><span>Education</span></h1>
+          <p>Dedicated faculty, modern teaching methods and a nurturing environment for every student.</p>
+          <div class="hero-btns">
+            <a href="faculty.html" class="btn btn-primary">Meet Faculty <i class="fas fa-arrow-right"></i></a>
+            <a href="school.html" class="btn btn-outline">Gallery <i class="fas fa-images"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image: url('../School/7.jpeg');">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="badge">Building Tomorrow's</span>
+          <h1>Leaders &<br><span>Achievers</span></h1>
+          <p>Empowering students with the confidence, skills and character to succeed in life.</p>
+          <div class="hero-btns">
+            <a href="team.html" class="btn btn-primary">Our Team <i class="fas fa-arrow-right"></i></a>
+            <a href="about.html" class="btn btn-outline">Our Vision <i class="fas fa-eye"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Slider Controls -->
+    <button class="slider-btn prev" id="prevBtn" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+    <button class="slider-btn next" id="nextBtn" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+    <div class="slider-dots" id="sliderDots"></div>
+  </section>
+
+  <!-- ===== STATS SECTION ===== -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fas fa-user-graduate"></i></div>
+        <div class="stat-number" data-target="1200">0</div>
+        <div class="stat-label">Students Enrolled</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+        <div class="stat-number" data-target="25">0</div>
+        <div class="stat-label">Expert Teachers</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+        <div class="stat-number" data-target="15">0</div>
+        <div class="stat-label">Years of Excellence</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fas fa-award"></i></div>
+        <div class="stat-number" data-target="98">0</div>
+        <div class="stat-label">% Pass Rate</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT PREVIEW ===== -->
+  <section class="about-preview section-pad">
+    <div class="container about-grid">
+      <div class="about-images">
+        <div class="img-main">
+          <img src="../School/3.jpeg" alt="School Building" loading="lazy" />
+        </div>
+        <div class="img-secondary">
+          <img src="../School/2.jpeg" alt="School Front" loading="lazy" />
+        </div>
+        <div class="experience-badge">
+          <strong>15+</strong>
+          <span>Years of<br>Excellence</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <span class="section-tag">About Us</span>
+        <h2 class="section-title">Nurturing Minds,<br>Building <span>Characters</span></h2>
+        <p class="about-lead">Swami Vivekanand School, established in Jari Bazar, Prayagraj, is dedicated to providing quality education rooted in the values of Swami Vivekananda — strength, discipline and self-belief.</p>
+        <p>Our school fosters an environment where every student is encouraged to discover their potential, develop critical thinking, and grow into responsible citizens. With experienced faculty and a student-first approach, we strive for academic excellence and overall personality development.</p>
+        <ul class="about-features">
+          <li><i class="fas fa-check-circle"></i> Experienced & Dedicated Faculty</li>
+          <li><i class="fas fa-check-circle"></i> Holistic Development Programs</li>
+          <li><i class="fas fa-check-circle"></i> Safe & Supportive Environment</li>
+          <li><i class="fas fa-check-circle"></i> Regular Parent-Teacher Connect</li>
+        </ul>
+        <a href="about.html" class="btn btn-primary">Read More <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES / WHY US ===== -->
+  <section class="features section-pad bg-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Why Choose Us</span>
+        <h2 class="section-title">What Makes Us <span>Special</span></h2>
+        <p>We go beyond textbooks to provide a complete learning experience.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon" style="background: #fff0f6;">
+            <i class="fas fa-book-open" style="color:#e91e8c;"></i>
+          </div>
+          <h3>Strong Academics</h3>
+          <p>Comprehensive curriculum following UP Board standards with focus on concept clarity and regular assessments.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background: #f0f4ff;">
+            <i class="fas fa-users" style="color:#1a237e;"></i>
+          </div>
+          <h3>Expert Faculty</h3>
+          <p>Qualified and experienced teachers who are passionate about education and student success.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background: #fff8e1;">
+            <i class="fas fa-star" style="color:#ff8f00;"></i>
+          </div>
+          <h3>All-Round Development</h3>
+          <p>Beyond academics — sports, cultural events, discipline and character building activities.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background: #f1f8e9;">
+            <i class="fas fa-shield-alt" style="color:#388e3c;"></i>
+          </div>
+          <h3>Safe Environment</h3>
+          <p>A disciplined, safe and inclusive campus where every child feels valued and secure.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background: #fce4ec;">
+            <i class="fas fa-heart" style="color:#c62828;"></i>
+          </div>
+          <h3>Value-Based Learning</h3>
+          <p>Inspired by the teachings of Swami Vivekananda — courage, service, compassion and truth.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" style="background: #e8f5e9;">
+            <i class="fas fa-handshake" style="color:#2e7d32;"></i>
+          </div>
+          <h3>Community Connect</h3>
+          <p>Strong bond with parents and the local community for the holistic growth of every student.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY PREVIEW ===== -->
+  <section class="gallery-preview section-pad">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Photo Gallery</span>
+        <h2 class="section-title">Life at <span>Our School</span></h2>
+        <p>A glimpse into the vibrant and active school life at Swami Vivekanand School.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item large">
+          <img src="../School/9.jpeg" alt="School Assembly" loading="lazy" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../School/1.jpeg" alt="Classroom" loading="lazy" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../School/4.jpeg" alt="Students" loading="lazy" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../School/8.jpeg" alt="School Event" loading="lazy" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../School/11.jpeg" alt="Girls Students" loading="lazy" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+      </div>
+      <div class="gallery-btn-wrap">
+        <a href="school.html" class="btn btn-primary">View Full Gallery <i class="fas fa-images"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FACULTY PREVIEW ===== -->
+  <section class="faculty-preview section-pad bg-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Faculty</span>
+        <h2 class="section-title">Meet Our <span>Teachers</span></h2>
+        <p>Dedicated educators committed to shaping the future of every student.</p>
+      </div>
+      <div class="faculty-grid">
+        <div class="faculty-card">
+          <div class="faculty-img">
+            <img src="../Teacher/Ajay sir.png" alt="Ajay Kumar - Principal" loading="lazy" />
+            <div class="faculty-social">
+              <a href="#" aria-label="email"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="faculty-info">
+            <h3>Ajay Kumar</h3>
+            <span>Principal</span>
+          </div>
+        </div>
+        <div class="faculty-card">
+          <div class="faculty-img">
+            <img src="../Teacher/Lakshmi Mam.png" alt="Lakshmi Mam" loading="lazy" />
+            <div class="faculty-social">
+              <a href="#" aria-label="email"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="faculty-info">
+            <h3>Lakshmi Mam</h3>
+            <span>Senior Teacher</span>
+          </div>
+        </div>
+        <div class="faculty-card">
+          <div class="faculty-img">
+            <img src="../Teacher/karan sir.png" alt="Karan Sir" loading="lazy" />
+            <div class="faculty-social">
+              <a href="#" aria-label="email"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="faculty-info">
+            <h3>Karan Sir</h3>
+            <span>Teacher</span>
+          </div>
+        </div>
+        <div class="faculty-card">
+          <div class="faculty-img">
+            <img src="../Teacher/Raju sir.png" alt="Raju Sir" loading="lazy" />
+            <div class="faculty-social">
+              <a href="#" aria-label="email"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="faculty-info">
+            <h3>Raju Sir</h3>
+            <span>Teacher</span>
+          </div>
+        </div>
+        <div class="faculty-card">
+          <div class="faculty-img">
+            <img src="../Teacher/Rajesh sir.jpeg" alt="Rajesh Sir" loading="lazy" />
+            <div class="faculty-social">
+              <a href="#" aria-label="email"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="faculty-info">
+            <h3>Rajesh Sir</h3>
+            <span>Teacher</span>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-btn-wrap">
+        <a href="faculty.html" class="btn btn-primary">View All Faculty <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUOTE SECTION ===== -->
+  <section class="quote-section">
+    <div class="container">
+      <div class="quote-box">
+        <i class="fas fa-quote-left quote-icon"></i>
+        <blockquote>"Arise, awake and stop not till the goal is reached."</blockquote>
+        <cite>— Swami Vivekananda</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT PREVIEW ===== -->
+  <section class="contact-preview section-pad">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact <span>Us</span></h2>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="c-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <strong>Address</strong>
+              <p>Swami Vivekanand School,<br>Jari Bazar, Prayagraj, U.P.</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="c-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <strong>Phone</strong>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="c-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <strong>Email</strong>
+              <p>info@svsprayagraj.edu.in</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="c-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <strong>School Hours</strong>
+              <p>Mon – Sat: 7:00 AM – 2:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm">
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <input type="text" placeholder="Your Name" required aria-label="Name" />
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Your Email" required aria-label="Email" />
+          </div>
+          <div class="form-group">
+            <input type="tel" placeholder="Phone Number" aria-label="Phone" />
+          </div>
+          <div class="form-group">
+            <textarea rows="4" placeholder="Your Message" required aria-label="Message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-full">Send Message <i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-about">
+          <div class="footer-logo">
+            <i class="fas fa-graduation-cap"></i>
+            <span>Swami Vivekanand School</span>
+          </div>
+          <p>Providing quality education and holistic development to the students of Prayagraj since over a decade.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="school.html"><i class="fas fa-chevron-right"></i> School</a></li>
+            <li><a href="faculty.html"><i class="fas fa-chevron-right"></i> Faculty</a></li>
+            <li><a href="team.html"><i class="fas fa-chevron-right"></i> Team</a></li>
+            <li><a href="developer.html"><i class="fas fa-chevron-right"></i> Developer</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Academics</h4>
+          <ul>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Admission</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Curriculum</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Examination</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Results</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Notice Board</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Info</h4>
+          <p><i class="fas fa-map-marker-alt"></i> Jari Bazar, Prayagraj, U.P.</p>
+          <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+          <p><i class="fas fa-envelope"></i> info@svsprayagraj.edu.in</p>
+          <p><i class="fas fa-clock"></i> Mon–Sat: 7AM – 2PM</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Swami Vivekanand School, Prayagraj. All Rights Reserved.</p>
+        <p>Designed with <i class="fas fa-heart" style="color:#e91e8c;"></i> by the Developer Team</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close"><i class="fas fa-times"></i></button>
+    <img src="" alt="Gallery image" id="lightboxImg" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

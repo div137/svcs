@@ -1,0 +1,60 @@
+SWAMI VIVEKANAND CONVENT SCHOOL — PROJECT STRUCTURE
+=====================================================
+Generated: 2026-12-27
+
+ROOT: c:\Users\divya\OneDrive\Desktop\Scl website\
+
+├── index.html          → Homepage (hero, stats, about, features, gallery, faculty, contact)
+├── about.html          → About the school
+├── academics.html      → Academic programs & curriculum
+├── facilities.html     → School facilities
+├── faculty.html        → Faculty & staff directory
+├── gallery.html        → Full photo gallery
+├── admission.html      → Admission process & form
+├── contact.html        → Contact page & map
+├── faq.html            → Frequently Asked Questions
+│
+├── css/
+│   ├── style.css       → Main design system (variables, components, layout)
+│   ├── responsive.css  → Media queries & mobile-first responsive rules
+│   └── animations.css  → Scroll animations, hover effects, transitions
+│
+├── js/
+│   ├── config.js       → Site-wide configuration & constants
+│   ├── main.js         → Navbar, back-to-top, scroll-spy, theme
+│   ├── slider.js       → Hero slider (auto-play, touch, keyboard)
+│   ├── gallery.js      → Lightbox gallery with filter
+│   └── forms.js        → Form validation & submission feedback
+│
+├── assets/
+│   ├── favicon/        → Favicon files
+│   └── icons/          → Custom SVG icons
+│
+├── environment/
+│   ├── image-inventory.json   → All image file metadata
+│   ├── image-mapping.json     → Image-to-page assignments
+│   └── project-structure.txt → This file
+│
+├── School/             → ORIGINAL - DO NOT MODIFY
+│   ├── 1.jpeg  ... 12.jpeg
+│   └── IMG20261221115630.jpg.jpeg
+│
+├── Teacher/            → ORIGINAL - DO NOT MODIFY
+│   ├── Ajay sir.png
+│   ├── karan sir.png
+│   ├── Lakshmi Mam.png
+│   ├── Raju sir.png
+│   └── Rajesh sir.jpeg
+│
+├── WebPage/            → LEGACY (old prototype)
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── Details.pdf         → ORIGINAL - Developer: Vaibhav Keshrwani
+├── manifest.json       → PWA Web App Manifest
+├── service-worker.js   → PWA offline support
+├── sitemap.xml         → SEO sitemap
+├── robots.txt          → Search engine rules
+├── package.json        → Project metadata
+└── README.md           → Project documentation

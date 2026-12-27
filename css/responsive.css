@@ -1,0 +1,209 @@
+/* ═══════════════════════════════════════════════════════════
+   SWAMI VIVEKANAND CONVENT SCHOOL — RESPONSIVE CSS
+   responsive.css  |  Mobile-First Media Queries
+   ═══════════════════════════════════════════════════════════ */
+
+/* ─── TABLET: max 1024px ─────────────────────────────────── */
+@media (max-width: 1024px) {
+
+  .staff-grid         { grid-template-columns: repeat(3, 1fr); }
+  .features-grid      { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid        { grid-template-columns: 1fr 1fr; gap: 2.5rem 3rem; }
+  .classes-grid       { grid-template-columns: repeat(4, 1fr); }
+  .stats-bar-grid     { gap: 1.5rem; }
+  .gallery-grid       { grid-template-columns: repeat(3, 1fr); }
+
+  .nav-links a        { padding: 6px 9px; font-size: 0.8rem; }
+  .nav-cta            { margin-left: var(--sp-2); }
+
+}
+
+/* ─── TABLET: max 900px ──────────────────────────────────── */
+@media (max-width: 900px) {
+
+  .about-grid         { grid-template-columns: 1fr; gap: 3rem; }
+  .about-imgs         { height: 340px; }
+  .about-badge        { left: 10px; }
+
+  .contact-grid       { grid-template-columns: 1fr; gap: 3rem; }
+
+  .quick-info .container { grid-template-columns: repeat(2, 1fr); }
+  .info-card          { border-right: none; border-bottom: 1px solid var(--clr-border); }
+  .info-card:nth-child(odd)  { border-right: 1px solid var(--clr-border); }
+  .info-card:last-child,
+  .info-card:nth-last-child(2) { border-bottom: none; }
+
+  .stats-bar-grid     { grid-template-columns: repeat(2, 1fr); }
+  .staff-grid         { grid-template-columns: repeat(2, 1fr); }
+  .classes-grid       { grid-template-columns: repeat(3, 1fr); }
+  .footer-grid        { grid-template-columns: 1fr 1fr; }
+  .form-row           { grid-template-columns: 1fr; }
+
+}
+
+/* ─── MOBILE: max 768px ──────────────────────────────────── */
+@media (max-width: 768px) {
+
+  :root {
+    --nav-h:     60px;
+    --topbar-h:  34px;
+  }
+
+  /* ── Hide desktop nav, show hamburger ── */
+  .nav-links { display: none !important; }
+  .nav-cta   { display: none; }
+  .hamburger { display: flex; }
+
+  /* ── Topbar ── */
+  .topbar .topbar-contact { display: none; }
+  .topbar-left { width: 100%; overflow: hidden; }
+
+  /* ── Hero ── */
+  .hero {
+    height: 88vw;
+    min-height: 440px;
+    max-height: 600px;
+  }
+  .hero-content h1 { font-size: 1.75rem; }
+  .hero-content p  { font-size: 0.9rem; }
+  .hero-btn        { width: 38px; height: 38px; font-size: 0.85rem; }
+  .hero-btn-prev   { left: 10px; }
+  .hero-btn-next   { right: 10px; }
+  .hero-actions    { gap: 0.75rem; }
+  .hero-actions .btn { padding: 10px 20px; font-size: 0.85rem; }
+
+  /* ── Quick info ── */
+  .quick-info { margin-top: -24px; border-radius: var(--r-md); }
+  .quick-info .container { grid-template-columns: 1fr 1fr; }
+
+  /* ── About ── */
+  .about-imgs  { height: 260px; }
+  .about-checks { grid-template-columns: 1fr; }
+  .about-content h2 { font-size: 1.5rem; }
+
+  /* ── Features ── */
+  .features-grid { grid-template-columns: 1fr; gap: 1rem; }
+
+  /* ── Classes ── */
+  .classes-grid { grid-template-columns: repeat(2, 1fr); gap: 0.75rem; }
+
+  /* ── Staff ── */
+  .staff-grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+  .staff-img  { height: 170px; }
+
+  /* ── Gallery ── */
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-auto-rows: 150px;
+  }
+  .gallery-item.tall { grid-row: span 1; }
+
+  /* ── Stats ── */
+  .stats-bar-grid { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .stat-item-num  { font-size: 1.9rem; }
+
+  /* ── CTA ── */
+  .cta-actions { flex-direction: column; align-items: center; }
+  .cta-actions .btn { width: 100%; max-width: 300px; }
+
+  /* ── Contact ── */
+  .contact-form-card { padding: 1.5rem; }
+
+  /* ── Footer ── */
+  .footer-grid        { grid-template-columns: 1fr; gap: 2rem; }
+  .footer-bottom-inner{ flex-direction: column; text-align: center; }
+  .dev-strip-inner    { flex-direction: column; text-align: center; }
+
+  /* ── Page hero ── */
+  .page-hero { padding: 3rem 0 2.5rem; }
+  .page-hero h1 { font-size: 1.5rem; }
+
+  /* ── Section headers ── */
+  .sec-header { margin-bottom: 2.5rem; }
+  .sec-header h2 { font-size: 1.5rem; }
+
+  /* ── Section padding ── */
+  .section-pad { padding-block: 3.5rem; }
+
+  /* ── Lightbox ── */
+  .lightbox-prev { left: 6px; }
+  .lightbox-next { right: 6px; }
+  .lightbox img  { max-width: 95vw; max-height: 80vh; }
+
+  /* ── Form row ── */
+  .form-row { grid-template-columns: 1fr; }
+
+}
+
+/* ─── MOBILE: max 540px ──────────────────────────────────── */
+@media (max-width: 540px) {
+
+  .container { width: 94%; }
+
+  .hero { height: 92vw; min-height: 380px; }
+  .hero-content { padding-right: 50px; }
+  .hero-kicker  { font-size: 0.7rem; }
+  .hero-content h1 { font-size: 1.5rem; }
+  .hero-content p  { display: none; }
+
+  .quick-info .container { grid-template-columns: 1fr; }
+  .info-card { border-right: none !important; border-bottom: 1px solid var(--clr-border); }
+  .info-card:last-child { border-bottom: none; }
+
+  .about-imgs  { height: 220px; }
+  .about-img-secondary { display: none; }
+  .about-badge { display: none; }
+
+  .staff-grid  { grid-template-columns: 1fr 1fr; }
+  .staff-img   { height: 150px; }
+  .staff-info h3 { font-size: 0.85rem; }
+
+  .classes-grid { grid-template-columns: repeat(2, 1fr); }
+
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-auto-rows: 120px;
+  }
+
+  .footer-grid  { grid-template-columns: 1fr; }
+  .stats-bar-grid { grid-template-columns: 1fr 1fr; }
+
+  .faq-question { padding: 1rem 1.25rem; }
+  .faq-answer   { padding: 0 1.25rem; }
+
+  .dev-btns { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+
+}
+
+/* ─── VERY SMALL: max 360px ──────────────────────────────── */
+@media (max-width: 360px) {
+
+  .hero { min-height: 340px; }
+  .hero-content h1 { font-size: 1.3rem; }
+  .hero-actions .btn { padding: 9px 16px; font-size: 0.8rem; }
+
+  .staff-grid  { grid-template-columns: 1fr; }
+  .classes-grid { grid-template-columns: 1fr 1fr; }
+  .stats-bar-grid { grid-template-columns: 1fr 1fr; }
+
+  .btn { padding: 10px 20px; font-size: 0.85rem; }
+
+}
+
+/* ─── PRINT ──────────────────────────────────────────────── */
+@media print {
+  .topbar, .navbar, .hero, .mobile-bottom-nav,
+  .back-to-top, .lightbox, .mobile-nav { display: none !important; }
+  body { background: white; color: black; padding-bottom: 0; }
+  .footer { background: #102A56 !important; -webkit-print-color-adjust: exact; }
+}
+
+/* ─── MOTION PREFERENCE ──────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .topbar-scroll-text { animation: none; }
+}

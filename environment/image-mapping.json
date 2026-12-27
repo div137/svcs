@@ -1,0 +1,55 @@
+{
+  "mapping_version": "1.0",
+  "base_paths": {
+    "school": "School/",
+    "teacher": "Teacher/"
+  },
+  "page_assignments": {
+    "index.html": {
+      "hero_slider": ["School/2.jpeg", "School/3.jpeg", "School/7.jpeg"],
+      "about_preview": ["School/2.jpeg", "School/3.jpeg"],
+      "gallery_preview": ["School/9.jpeg", "School/1.jpeg", "School/4.jpeg", "School/8.jpeg", "School/11.jpeg"],
+      "faculty_preview": ["Teacher/Ajay sir.png", "Teacher/Lakshmi Mam.png", "Teacher/karan sir.png"]
+    },
+    "about.html": {
+      "hero": "School/3.jpeg",
+      "building": ["School/2.jpeg", "School/3.jpeg", "School/IMG20261221115630.jpg.jpeg"],
+      "students": ["School/8.jpeg", "School/7.jpeg"]
+    },
+    "gallery.html": {
+      "all_images": [
+        "School/1.jpeg", "School/2.jpeg", "School/3.jpeg",
+        "School/4.jpeg", "School/5.jpeg", "School/6.jpeg",
+        "School/7.jpeg", "School/8.jpeg", "School/9.jpeg",
+        "School/11.jpeg", "School/12.jpeg", "School/IMG20261221115630.jpg.jpeg"
+      ]
+    },
+    "faculty.html": {
+      "teachers": [
+        { "image": "Teacher/Ajay sir.png",    "name": "Ajay Kumar",    "role": "Principal",        "subject": "Administration" },
+        { "image": "Teacher/Lakshmi Mam.png", "name": "Lakshmi Mam",  "role": "Senior Teacher",   "subject": "Hindi & Arts" },
+        { "image": "Teacher/karan sir.png",   "name": "Karan Sir",    "role": "Teacher",           "subject": "Mathematics" },
+        { "image": "Teacher/Raju sir.png",    "name": "Raju Sir",     "role": "Teacher",           "subject": "Science" },
+        { "image": "Teacher/Rajesh sir.jpeg", "name": "Rajesh Sir",   "role": "Teacher",           "subject": "Social Studies" }
+      ]
+    },
+    "academics.html": {
+      "hero": "School/9.jpeg",
+      "classroom": ["School/1.jpeg", "School/4.jpeg", "School/5.jpeg", "School/6.jpeg"]
+    },
+    "facilities.html": {
+      "building": ["School/2.jpeg", "School/3.jpeg"],
+      "campus": ["School/7.jpeg", "School/8.jpeg"]
+    },
+    "admission.html": {
+      "hero": "School/8.jpeg"
+    },
+    "contact.html": {
+      "hero": "School/2.jpeg"
+    }
+  },
+  "developer": {
+    "name": "Vaibhav Keshrwani",
+    "source": "Details.pdf metadata - Author field"
+  }
+}

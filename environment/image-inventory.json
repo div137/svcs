@@ -1,0 +1,33 @@
+{
+  "generated": "2026-12-27",
+  "school_images": {
+    "path": "School/",
+    "files": [
+      { "filename": "1.jpeg",  "type": "image/jpeg", "usage": "classroom - boys studying" },
+      { "filename": "2.jpeg",  "type": "image/jpeg", "usage": "school building front - name board visible" },
+      { "filename": "3.jpeg",  "type": "image/jpeg", "usage": "school building full view - welcome mural" },
+      { "filename": "4.jpeg",  "type": "image/jpeg", "usage": "classroom - mixed students writing exam" },
+      { "filename": "5.jpeg",  "type": "image/jpeg", "usage": "classroom - students with teacher" },
+      { "filename": "6.jpeg",  "type": "image/jpeg", "usage": "classroom - students studying" },
+      { "filename": "7.jpeg",  "type": "image/jpeg", "usage": "morning assembly - boys on rooftop" },
+      { "filename": "8.jpeg",  "type": "image/jpeg", "usage": "morning assembly - girls in uniform" },
+      { "filename": "9.jpeg",  "type": "image/jpeg", "usage": "classroom - girls studying, teacher standing" },
+      { "filename": "11.jpeg", "type": "image/jpeg", "usage": "classroom - girls with teacher" },
+      { "filename": "12.jpeg", "type": "image/jpeg", "usage": "classroom - girls class duplicate of 11" },
+      { "filename": "IMG20261221115630.jpg.jpeg", "type": "image/jpeg", "usage": "school building close-up shot" }
+    ]
+  },
+  "teacher_images": {
+    "path": "Teacher/",
+    "files": [
+      { "filename": "Ajay sir.png",    "type": "image/png",  "identified": true,  "name": "Ajay Kumar",    "role": "Principal" },
+      { "filename": "karan sir.png",   "type": "image/png",  "identified": true,  "name": "Karan Sir",     "role": "Teacher" },
+      { "filename": "Lakshmi Mam.png", "type": "image/png",  "identified": true,  "name": "Lakshmi Mam",  "role": "Senior Teacher" },
+      { "filename": "Raju sir.png",    "type": "image/png",  "identified": true,  "name": "Raju Sir",      "role": "Teacher" },
+      { "filename": "Rajesh sir.jpeg", "type": "image/jpeg", "identified": true,  "name": "Rajesh Sir",    "role": "Teacher" }
+    ]
+  },
+  "other_files": [
+    { "filename": "Details.pdf", "path": "Details.pdf", "author": "VAIBHAV KESHRWANI", "note": "Developer details PDF" }
+  ]
+}
